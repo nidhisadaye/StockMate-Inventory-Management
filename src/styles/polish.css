@@ -1,0 +1,61 @@
+﻿/* StockMate theme: forest green, warm ivory and quiet brass accents. */
+:root {
+  --green-900: #174d38;
+  --green-800: #205e43;
+  --green-700: #2f7653;
+  --green-100: #e8efe8;
+  --canvas: #f5f6f1;
+  --text: #252b27;
+  --muted: #7b8179;
+  --border: #e5e8df;
+  --accent-brass: #b4945b;
+  background: var(--canvas);
+}
+body { background: var(--canvas); }
+.sidebar {
+  background: var(--green-900);
+  border-right-color: #123f2e;
+  box-shadow: 3px 0 16px rgb(18 50 35 / 5%);
+}
+.brand { border-bottom-color: rgb(255 255 255 / 9%); }
+.brand-icon { background: #edf3e9; color: var(--green-900); }
+.brand b { color: #f6f7f2; letter-spacing: -.045em; }
+.brand span { color: #a9c1af; }
+.sidebar .icon-button { color: #d2e0d4; }
+.sidebar .icon-button:hover { background: rgb(255 255 255 / 10%); color: #fff; }
+.store-switch { border-color: rgb(255 255 255 / 12%); background: rgb(255 255 255 / 5%); }
+.store-avatar { background: #2d674b; color: #f0f4ed; }
+.store-switch strong { color: #f3f6f1; }
+.store-switch span { color: #b0c3b4; }
+.nav-group > p { color: #99b29f; }
+.nav-link { color: #d0dfd3; }
+.nav-link:hover { background: rgb(255 255 255 / 8%); color: #fff; }
+.nav-link.active { background: #f0f3eb; color: var(--green-900); box-shadow: 0 2px 7px rgb(11 43 28 / 12%); }
+.nav-link.active:before { background: var(--accent-brass); }
+.nav-count { background: #dfe9dd; color: var(--green-900); }
+.plan-card { border-color: rgb(255 255 255 / 12%); background: #20563f; }
+.plan-icon { color: #d0b57b; }
+.plan-card strong { color: #f3f6f1; }
+.plan-card > span:not(.plan-icon) { color: #bed0c1; }
+.plan-progress { background: rgb(255 255 255 / 14%); }
+.plan-progress i { background: #9fbd9f; }
+.plan-card small { color: #adc2b2; }
+.sidebar-foot { color: #b5c9b9; }
+.sidebar-foot .online-dot { background: #8fc99b; box-shadow: 0 0 0 3px rgb(143 201 155 / 12%); }
+.content-area { background: transparent; }
+.topbar { background: rgb(255 255 253 / 96%); border-bottom-color: #e6e9e1; }
+.page-heading h1 { color: #20372b; }
+.page-heading .eyebrow { color: #778d7d; }
+.metric-card, .panel, .table-card, .report-metrics article { border-color: #e5e8df; }
+.metric-icon.sand { background: #f4efe3; color: #9b7b43; }
+.metric-icon.rose { background: #f7eeea; color: #aa715b; }
+.demo-label { color: #7a6947; }
+.demo-label i { background: var(--accent-brass); }
+.count-badge { background: #f5f0e5; color: #9b7d48; }
+.button-primary { background: var(--green-900); }
+.button-primary:hover { background: #103c2b; }
+.status-pill.good { background: #edf3ea; color: #477a52; }
+.status-pill.good i { background: #64956a; }
+@media (max-width: 900px) {
+  .sidebar { box-shadow: 8px 0 24px rgb(15 43 29 / 20%); }
+}
