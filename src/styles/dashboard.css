@@ -1,0 +1,74 @@
+﻿.dashboard-page{--dash-ink:#17352a;--dash-muted:#718077;--dash-mint:#55d7aa;--dash-lime:#d9f477;--dash-coral:#f28c72;--dash-violet:#8e87e8;--dash-blue:#5b9dd5;min-height:100%;padding-bottom:8px}
+.dashboard-hero{position:relative;isolation:isolate;overflow:hidden;margin-bottom:17px;padding:23px 25px 2px;border:1px solid #245b41;border-radius:17px;background:radial-gradient(ellipse at 86% 15%,rgb(85 215 170 / 23%),transparent 35%),radial-gradient(ellipse at 12% 120%,rgb(217 244 119 / 10%),transparent 44%),linear-gradient(118deg,#112c23,#184b36 63%,#123728);box-shadow:0 15px 38px rgb(16 58 38 / 13%);animation:dash-fade-up .65s cubic-bezier(.16,1,.3,1) both}
+.dashboard-hero:before{position:absolute;z-index:-1;top:-145px;right:7%;width:350px;height:350px;border:1px solid rgb(217 244 119 / 19%);border-radius:50%;box-shadow:0 0 0 35px rgb(217 244 119 / 3%),0 0 0 75px rgb(85 215 170 / 4%);content:'';animation:dash-orbit 11s ease-in-out infinite}
+.dashboard-hero:after{position:absolute;z-index:-1;right:0;bottom:0;left:0;height:1px;background:linear-gradient(90deg,transparent,rgb(217 244 119 / 42%),transparent);content:''}
+.dashboard-hero .page-heading{margin:0 0 17px}
+.dashboard-hero .eyebrow{width:max-content;margin-bottom:9px;padding:6px 9px;border:1px solid rgb(179 226 191 / 19%);border-radius:20px;background:rgb(255 255 255 / 6%);color:#b8dac2;font-size:8px;letter-spacing:.11em}
+.dashboard-hero h1{color:#f4f8ef;font-size:29px;letter-spacing:-.055em}
+.dashboard-hero h1 span{color:var(--dash-lime)}
+.dashboard-hero p{color:#c1d8c9}
+.dashboard-hero .button-outline{height:39px;border-color:rgb(217 244 119 / 65%);background:var(--dash-lime);color:#183b2d;font-weight:700;box-shadow:0 7px 17px rgb(4 24 15 / 18%);transition:transform .2s,background .2s,box-shadow .2s}
+.dashboard-hero .button-outline:hover{transform:translateY(-2px);border-color:#e8ff98;background:#e8ff98;box-shadow:0 10px 22px rgb(4 24 15 / 25%)}
+.dashboard-page .metric-grid{gap:12px}
+.dashboard-page .metric-card{overflow:hidden;min-height:126px;padding:15px 16px;border:1px solid transparent;border-radius:13px;box-shadow:0 7px 20px rgb(24 47 33 / 5%);transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s,border-color .24s;animation:dash-fade-up .58s cubic-bezier(.16,1,.3,1) both}
+.dashboard-page .metric-card:nth-child(1){background:linear-gradient(145deg,#e3f8ec,#f3fbf2);border-color:#d9f0e0;animation-delay:.06s}
+.dashboard-page .metric-card:nth-child(2){background:linear-gradient(145deg,#eeedff,#f8f7ff);border-color:#e4e2fb;animation-delay:.11s}
+.dashboard-page .metric-card:nth-child(3){background:linear-gradient(145deg,#fff3d8,#fffaf0);border-color:#f4e9cc;animation-delay:.16s}
+.dashboard-page .metric-card:nth-child(4){background:linear-gradient(145deg,#e1f6f0,#f4fcf8);border-color:#d8eee6;animation-delay:.21s}
+.dashboard-page .metric-card:nth-child(5){background:linear-gradient(145deg,#e6f1ff,#f5f9ff);border-color:#dce9f8;animation-delay:.26s}
+.dashboard-page .metric-card:nth-child(6){background:radial-gradient(ellipse at 100% 0%,rgb(85 215 170 / 21%),transparent 45%),linear-gradient(135deg,#143b2c,#1a563c);border-color:#174832;animation-delay:.31s}
+.dashboard-page .metric-card:nth-child(7){background:linear-gradient(145deg,#fff0eb,#fff8f5);border-color:#f5e2da;animation-delay:.36s}
+.dashboard-page .metric-card:hover{transform:translateY(-4px);box-shadow:0 15px 28px rgb(24 47 33 / 10%)}
+.dashboard-page .metric-card:nth-child(1):hover{border-color:#b5e4c5}.dashboard-page .metric-card:nth-child(2):hover{border-color:#c8c4f2}.dashboard-page .metric-card:nth-child(3):hover{border-color:#ead79f}.dashboard-page .metric-card:nth-child(4):hover{border-color:#b5e6d6}.dashboard-page .metric-card:nth-child(5):hover{border-color:#bdd7f5}.dashboard-page .metric-card:nth-child(6):hover{border-color:#58bb89}.dashboard-page .metric-card:nth-child(7):hover{border-color:#f0bcad}
+.dashboard-page .metric-card:nth-child(1) .metric-icon{background:#cbf1d8;color:#178153}.dashboard-page .metric-card:nth-child(2) .metric-icon{background:#dcd9ff;color:#655fd0}.dashboard-page .metric-card:nth-child(3) .metric-icon{background:#ffe6aa;color:#a77920}.dashboard-page .metric-card:nth-child(4) .metric-icon{background:#c8eee1;color:#16896a}.dashboard-page .metric-card:nth-child(5) .metric-icon{background:#cfe4ff;color:#3f78b7}.dashboard-page .metric-card:nth-child(6) .metric-icon{background:rgb(217 244 119 / 15%);color:var(--dash-lime)}.dashboard-page .metric-card:nth-child(7) .metric-icon{background:#ffddd2;color:#ca6b55}
+.dashboard-page .metric-icon{transition:transform .25s cubic-bezier(.2,.8,.2,1),border-radius .25s}.dashboard-page .metric-card:hover .metric-icon{transform:rotate(-7deg) scale(1.1);border-radius:12px}
+.dashboard-page .metric-value{color:#20392c;font-size:21px}.dashboard-page .metric-name{color:#68796e;font-weight:600}.dashboard-page .metric-card:nth-child(6) .metric-value{color:#f5f8ed}.dashboard-page .metric-card:nth-child(6) .metric-name{color:#c5d9c9}.dashboard-page .metric-change.down{color:#bd654e}.dashboard-page .metric-extra{color:#ad654f}
+.dashboard-page .chart-grid{animation:dash-fade-up .65s cubic-bezier(.16,1,.3,1) .2s both}
+.dashboard-page .panel{border-color:#e1e8df;border-radius:14px;box-shadow:0 6px 20px rgb(22 49 32 / 4%);transition:transform .23s,box-shadow .23s,border-color .23s}
+.dashboard-page .panel:hover{transform:translateY(-2px);border-color:#d1dfd2;box-shadow:0 13px 29px rgb(22 49 32 / 8%)}
+.dashboard-page .sales-panel,.dashboard-page .stock-panel{padding:19px 20px}
+.dashboard-page .panel-head h2{color:#1d3d2e;font-size:13px}
+.dashboard-page .panel-head>div>span{color:#7e9084}
+.dashboard-page .period-select{border-color:#dce8dd;background:#f8fbf6;color:#41674e}
+.dashboard-page .chart-legend>span{color:#74867b}
+.dashboard-page .chart-legend>span i{background:#55d7aa;box-shadow:0 0 0 3px #e0f8eb}
+.dashboard-page .chart-legend>strong{color:#194b34}
+.dashboard-page .sales-chart{filter:drop-shadow(0 2px 3px rgb(32 132 92 / 7%))}
+.dashboard-page .recharts-area-curve{stroke-dasharray:1000;stroke-dashoffset:1000;animation:dash-chart-line 1.6s cubic-bezier(.22,.8,.3,1) .45s forwards}
+.dashboard-page .recharts-area-area{opacity:0;animation:dash-chart-fill 1s ease .65s forwards}
+.dashboard-page .recharts-pie-sector{filter:drop-shadow(0 2px 2px rgb(25 59 40 / 9%))}
+.dashboard-page .donut-label strong{color:#173e2e}.dashboard-page .donut-label span{color:#7d8b7f}
+.dashboard-page .stock-legend>div{padding:5px 0;border-bottom:1px solid #f0f3ee}
+.dashboard-page .stock-legend i{box-shadow:0 0 0 3px #f2f6f0}
+.dashboard-page .stock-legend span{color:#617267}.dashboard-page .stock-legend strong{color:#284635}
+.dashboard-page .lower-grid{animation:dash-fade-up .65s cubic-bezier(.16,1,.3,1) .3s both}
+.dashboard-page .low-panel,.dashboard-page .movement-panel{padding:18px 19px}
+.dashboard-page .count-badge{border:1px solid #ffd9cc;background:#fff0eb;color:#c36b54}
+.dashboard-page .alert-row{border-top-color:#eef1eb;transition:background .2s,transform .2s}
+.dashboard-page .alert-row:hover{transform:translateX(3px);background:#fbfcf8}
+.dashboard-page .product-thumb{background:#e5f7ed;color:#198658}
+.dashboard-page .alert-row:has(.alert-level.critical) .product-thumb{background:#fff0eb;color:#d17159}
+.dashboard-page .alert-product strong{color:#284232}.dashboard-page .alert-product span{color:#839087}
+.dashboard-page .stock-qty{color:#476653}
+.dashboard-page .alert-level.low{background:#fff6dd;color:#98732e}.dashboard-page .alert-level.low i{background:#d5ab47}
+.dashboard-page .alert-level.critical{background:#fff0eb;color:#bd614c}.dashboard-page .alert-level.critical i{background:#e47b61}
+.dashboard-page .movement-row{border-top-color:#edf1eb;transition:background .18s}
+.dashboard-page .movement-row:hover{background:#fafcf8}
+.dashboard-page .movement-icon.in{background:#e1f7eb;color:#168859}.dashboard-page .movement-icon.out{background:#fff0eb;color:#ce7057}
+.dashboard-page .movement-row strong{color:#294535}.dashboard-page .movement-row span{color:#829187}
+.dashboard-page .positive{color:#168859}.dashboard-page .negative{color:#d06e55}
+.dashboard-page .recent-sales{margin-top:14px;padding:18px 19px 5px;animation:dash-fade-up .65s cubic-bezier(.16,1,.3,1) .4s both}
+.dashboard-page .recent-sales .panel-head{margin-bottom:3px}
+.dashboard-page .recent-table-wrap th{color:#798a7e;border-color:#e8eee7}
+.dashboard-page .recent-table-wrap td{border-color:#edf1eb}
+.dashboard-page .recent-table-wrap tbody tr{transition:background .18s}
+.dashboard-page .recent-table-wrap tbody tr:hover{background:#f3faf4}
+.dashboard-page .invoice-cell{color:#168859}.dashboard-page .cell-strong{color:#274331}
+.dashboard-page .status-pill.good{background:#e4f6eb;color:#267648}.dashboard-page .status-pill.good i{background:#40a56a}
+.dashboard-page .text-link{color:#22865d}.dashboard-page .text-link:hover{color:#14583b}
+@keyframes dash-fade-up{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dash-chart-line{to{stroke-dashoffset:0}}
+@keyframes dash-chart-fill{to{opacity:1}}
+@keyframes dash-orbit{0%,100%{transform:scale(.96);opacity:.72}50%{transform:scale(1.05);opacity:1}}
+@media(max-width:680px){.dashboard-hero{padding:18px 16px 1px;border-radius:13px}.dashboard-hero:before{right:-150px}.dashboard-hero .page-heading{gap:10px}.dashboard-hero h1{font-size:24px}.dashboard-hero .button-outline{height:34px;padding:0 9px;font-size:9px}.dashboard-page .metric-card{min-height:112px;padding:12px;border-radius:11px}.dashboard-page .metric-value{font-size:18px}.dashboard-page .metric-extra{font-size:8px}.dashboard-page .sales-panel,.dashboard-page .stock-panel{padding:15px}.dashboard-page .low-panel,.dashboard-page .movement-panel{padding:15px}.dashboard-page .recent-sales{padding:15px 13px 4px}}
+@media(prefers-reduced-motion:reduce){.dashboard-hero,.dashboard-hero:before,.dashboard-page .metric-card,.dashboard-page .chart-grid,.dashboard-page .lower-grid,.dashboard-page .recent-sales,.dashboard-page .recharts-area-curve,.dashboard-page .recharts-area-area{animation:none!important;opacity:1!important;transform:none!important}.dashboard-page .metric-card,.dashboard-page .panel,.dashboard-page .alert-row,.dashboard-page .metric-icon{transition:none!important}}
